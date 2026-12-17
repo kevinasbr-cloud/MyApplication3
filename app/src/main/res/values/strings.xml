@@ -1,0 +1,71 @@
+<resources>
+    <string name="app_name">Meteo Map</string>
+
+    <!-- Actions -->
+    <string name="action_logout">Logout</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_close">Close</string>
+
+    <!-- Authentication -->
+    <string name="auth_title">Meteo Map</string>
+    <string name="auth_subtitle">Sign in or create an account to access the weather map and forecasts.</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_sign_in">Sign In</string>
+    <string name="btn_register">Register</string>
+    <string name="error_email_required">Please enter a valid email address.</string>
+    <string name="error_password_short">Password must be at least 6 characters.</string>
+    <string name="error_auth_failed">Authentication failed: %1$s</string>
+    <string name="error_auth_unknown">Authentication failed. Please try again.</string>
+    <string name="msg_signed_out">Signed out</string>
+
+    <!-- Map & Filtering -->
+    <string name="hint_search_places">Search by place or division</string>
+    <string name="hint_division_filter">Administrative division</string>
+    <string name="filter_all_divisions">All divisions</string>
+    <string name="status_loading_places">Loading places…</string>
+    <string name="status_places_shown">Showing %1$d of %2$d places</string>
+    <string name="status_places_capped">Showing %1$d of %2$d matching places (refine filter to see more)</string>
+    <string name="status_no_places_match">No places match the current filter.</string>
+    <string name="error_load_places">Failed to load places: %1$s</string>
+    <string name="error_load_places_unknown">Failed to load places. Please try again.</string>
+    <string name="error_unauthenticated">Please sign in to view weather data.</string>
+
+    <!-- Forecast Summary -->
+    <string name="forecast_loading">Loading forecast…</string>
+    <string name="forecast_error">Failed to load forecast: %1$s</string>
+    <string name="forecast_error_unknown">Failed to load forecast. Please try again.</string>
+    <string name="forecast_unavailable">No forecast data available for this location.</string>
+    <string name="forecast_time_utc">Forecast time (UTC): %1$s</string>
+    <string name="label_condition">Condition</string>
+    <string name="label_temperature">Temperature</string>
+    <string name="label_feels_like">Feels like</string>
+    <string name="label_wind_speed">Wind speed</string>
+    <string name="label_humidity">Humidity</string>
+    <string name="format_temperature">%1$.1f °C</string>
+    <string name="format_wind_speed">%1$.1f m/s</string>
+    <string name="format_humidity">%1$d%%</string>
+
+    <!-- Meteo.lt Condition Codes -->
+    <string name="condition_clear">Clear</string>
+    <string name="condition_partly_cloudy">Partly cloudy</string>
+    <string name="condition_cloudy_with_sunny_intervals">Cloudy with sunny intervals</string>
+    <string name="condition_cloudy">Cloudy</string>
+    <string name="condition_light_rain">Light rain</string>
+    <string name="condition_rain">Rain</string>
+    <string name="condition_heavy_rain">Heavy rain</string>
+    <string name="condition_thunder">Thunder</string>
+    <string name="condition_isolated_thunderstorms">Isolated thunderstorms</string>
+    <string name="condition_thunderstorms">Thunderstorms</string>
+    <string name="condition_heavy_rain_with_thunderstorms">Heavy rain with thunderstorms</string>
+    <string name="condition_light_sleet">Light sleet</string>
+    <string name="condition_sleet">Sleet</string>
+    <string name="condition_freezing_rain">Freezing rain</string>
+    <string name="condition_hail">Hail</string>
+    <string name="condition_light_snow">Light snow</string>
+    <string name="condition_snow">Snow</string>
+    <string name="condition_heavy_snow">Heavy snow</string>
+    <string name="condition_fog">Fog</string>
+    <string name="condition_unknown">Unknown</string>
+</resources>
